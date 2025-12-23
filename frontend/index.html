@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Personal Finance Tracker</h2>
+
+<form id="txnForm">
+  <input type="number" id="category" placeholder="Category ID" required>
+  <input type="number" id="amount" placeholder="Amount" required>
+  
+  <select id="type">
+    <option value="income">Income</option>
+    <option value="expense">Expense</option>
+  </select>
+
+  <input type="date" id="date" required>
+  <button>Add Transaction</button>
+</form>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Amount</th>
+      <th>Type</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody id="data"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
